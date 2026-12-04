@@ -206,6 +206,8 @@
         "Dagliga positiva affirmationer med animationer. Under testning inför publicering på Google Play.": "Daily positive affirmations with animations. In testing before release on Google Play.",
         "Videodemo": "Video demo",
         "Mörkt läge": "Dark mode",
+        "Ladda ner APK (Android)": "Download APK (Android)",
+        "Appen installeras direkt från filen, inte från Google Play. Telefonen kan därför fråga om du tillåter installation från den här källan – det är normalt.": "The app is installed directly from the file, not from Google Play, so your phone may ask whether you allow installs from this source – that is normal.",
         "Frågor om dina uppgifter?": "Questions about your data?",
         "Har du skickat ett meddelande till mig och vill veta vad jag har sparat, eller vill att jag raderar det? Skriv till mig, så ordnar jag det:": "Have you sent me a message and want to know what I have saved, or want me to delete it? Just write to me and I will sort it out:",
         "Pågår nu": "In progress",
