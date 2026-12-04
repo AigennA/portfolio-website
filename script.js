@@ -168,13 +168,13 @@ window.scrollTo({ top: 0, behavior: "instant" });
                             type: "image",
                             wide: true,
                             src: "images/projects/listo-banner.webp",
-                            description: "Listo – en snabb inköpslista för Android som fungerar helt offline. Varje vara hamnar automatiskt under rätt avdelning, så listan redan är sorterad när du kommer till butiken. Byggd med Kotlin och Jetpack Compose (Material 3), all data sparas lokalt med Room – inget konto, ingen server. Tre språk (svenska, engelska, turkiska), ljust och mörkt tema och tolv accentfärger som uppfyller WCAG AA. Kommer snart till Google Play, därefter även till iOS."
+                            description: "Listo – en snabb inköpslista för Android som fungerar helt offline. Varje vara hamnar automatiskt under rätt avdelning, så listan redan är sorterad när du kommer till butiken. Med butikskartor handlar du gång för gång, och utgiftsöversikten visar vad du har handlat för. Byggd med Kotlin och Jetpack Compose (Material 3), all data sparas lokalt med Room – inget konto, ingen server. Tre språk (svenska, engelska, turkiska), ljust och mörkt tema och tolv accentfärger som uppfyller WCAG AA. Kommer snart till Google Play, därefter även till iOS."
                         },
                         {
                             title: "Mina listor",
                             type: "image",
                             src: "images/projects/listo-lists.webp",
-                            description: "Alla listor med framsteg, summa, datum och påminnelse. Byt namn, dela, kopiera eller ta bort en lista – en kopia kommer tillbaka med alla varor avbockade."
+                            description: "Alla listor med framsteg, summa, butik, datum och påminnelse. Byt namn, dela, kopiera eller ta bort en lista – en kopia kommer tillbaka med alla varor avbockade."
                         },
                         {
                             title: "Sorteras automatiskt",
@@ -189,10 +189,16 @@ window.scrollTo({ top: 0, behavior: "instant" });
                             description: "Ge varorna ett pris och listan en budget – Listo visar hur mycket som är kvar eller hur mycket du är över, i telefonens valuta."
                         },
                         {
-                            title: "Kategorier",
+                            title: "Butikskarta",
                             type: "image",
-                            src: "images/projects/listo-categories.webp",
-                            description: "Avdelningar som frukt och grönt, mejeri, bröd, kött och fisk, dryck, skafferi, städ, frukost och snacks."
+                            src: "images/projects/listo-store-map.webp",
+                            description: "Lägg till butikerna du handlar i och placera gångarna, ingången och kassan en gång. Sedan handlar du gång för gång – tryck på en gång för att se vad du ska hämta där."
+                        },
+                        {
+                            title: "Utgifter",
+                            type: "image",
+                            src: "images/projects/listo-spending.webp",
+                            description: "Se vad du har handlat för per vecka, månad eller egen period, jämfört med perioden innan – per kategori eller per butik. Kan delas som text eller kalkylark (CSV)."
                         },
                         {
                             title: "Kalender",
@@ -201,10 +207,10 @@ window.scrollTo({ top: 0, behavior: "instant" });
                             description: "Planera en lista till ett datum med valfri påminnelse och se hela månaden i den inbyggda kalendern."
                         },
                         {
-                            title: "Accentfärger",
+                            title: "Inställningar",
                             type: "image",
-                            src: "images/projects/listo-colours.webp",
-                            description: "Ljust, mörkt eller systemtema och tolv accentfärger, alla anpassade för WCAG AA-kontrast och färgväljaren fungerar med TalkBack."
+                            src: "images/projects/listo-settings.webp",
+                            description: "Ljust, mörkt eller systemtema och tolv accentfärger anpassade för WCAG AA-kontrast – färgväljaren fungerar med TalkBack. Här väljer du också språk, valuta och dina butiker."
                         }
                     ]
                 },
@@ -369,7 +375,7 @@ window.scrollTo({ top: 0, behavior: "instant" });
     // open: [category, project] opens that gallery/detail; ["LIA Fullstack"] opens the LIA page
     const projectCards = [
         { title: "LisTo", cat: "Mobilappar", tag: "Mobilapp · Snart på Google Play", tone: "coral", img: "images/projects/listo-cover.webp", w: 1200, h: 900,
-          desc: "Offline inköpslista som sorterar varorna efter avdelning, med budget, kalender och påminnelser, tolv accentfärger och tre språk. Kommer snart till Google Play, därefter iOS.", tech: "Kotlin · Jetpack Compose · Material 3 · Room", open: ["Mobilappar", "LisTo"], featured: true },
+          desc: "Offline inköpslista som sorterar varorna efter avdelning, med butikskartor, budget, utgiftsöversikt, kalender och påminnelser och tre språk. Kommer snart till Google Play, därefter iOS.", tech: "Kotlin · Jetpack Compose · Material 3 · Room", open: ["Mobilappar", "LisTo"], featured: true },
         { title: "Prenumerationskollen", cat: "Mobilappar", tag: "Egenarbete · Mobilapp", tone: "coral", img: "images/projects/prenumerationskollen.png", w: 342, h: 605,
           desc: "Håll koll på dina prenumerationer: status, månadskostnad, betyg och totalt betalt. Kopplad till ett eget REST-API.", tech: "React Native · Expo · REST-API", open: ["Mobilappar", "Prenumerationskollen"], featured: true },
         { title: "Daily Affirmations", cat: "Mobilappar", tag: "Mobilapp", tone: "coral", img: "images/data.webp", w: 640, h: 360,
