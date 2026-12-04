@@ -168,6 +168,8 @@ window.scrollTo({ top: 0, behavior: "instant" });
                             type: "image",
                             wide: true,
                             src: "images/projects/listo-banner.webp",
+                            // Fixed file name: a new version only replaces downloads/Listo.apk, the link stays the same
+                            links: { apk: "downloads/Listo.apk" },
                             description: "Listo – en snabb inköpslista för Android som fungerar helt offline. Varje vara hamnar automatiskt under rätt avdelning, så listan redan är sorterad när du kommer till butiken. Med butikskartor handlar du gång för gång, och utgiftsöversikten visar vad du har handlat för. Byggd med Kotlin och Jetpack Compose (Material 3), all data sparas lokalt med Room – inget konto, ingen server. Tre språk (svenska, engelska, turkiska), ljust och mörkt tema och tolv accentfärger som uppfyller WCAG AA. Kommer snart till Google Play, därefter även till iOS."
                         },
                         {
@@ -516,7 +518,9 @@ window.scrollTo({ top: 0, behavior: "instant" });
                                             <div class="project-links">
                                                 ${proj.links.live ? `<a href="${proj.links.live}" target="_blank" rel="noopener" class="btn">Live Demo</a>` : ""}
                                                 ${proj.links.github ? `<a href="${proj.links.github}" target="_blank" rel="noopener" class="btn">GitHub</a>` : ""}
-                                            </div>` : ""}
+                                                ${proj.links.apk ? `<a href="${proj.links.apk}" download class="btn">Ladda ner APK (Android)</a>` : ""}
+                                            </div>
+                                            ${proj.links.apk ? `<p class="apk-note">Appen installeras direkt från filen, inte från Google Play. Telefonen kan därför fråga om du tillåter installation från den här källan – det är normalt.</p>` : ""}` : ""}
                                         </div>`
                                     ).join("")}
                                 </div>

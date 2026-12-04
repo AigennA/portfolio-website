@@ -73,7 +73,7 @@ function checkLocalFiles() {
     for (const src of sources) {
         const text = readFileSync(join(ROOT, src), "utf8");
         const refs = [
-            ...text.matchAll(/["'(]((?:images|fonts|videos)\/[^"')\s?#]+)/g),
+            ...text.matchAll(/["'(]((?:images|fonts|videos|downloads)\/[^"')\s?#]+)/g),
             ...text.matchAll(/(?:src|href)="(?!https?:|mailto:|tel:|#|data:|\/\/)([^"?#]+)/g)
         ].map((m) => m[1]);
         for (const ref of refs) {
