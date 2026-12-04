@@ -206,7 +206,6 @@
         "Mörkt läge": "Dark mode",
         "Frågor om dina uppgifter?": "Questions about your data?",
         "Har du skickat ett meddelande till mig och vill veta vad jag har sparat, eller vill att jag raderar det? Skriv till mig, så ordnar jag det:": "Have you sent me a message and want to know what I have saved, or want me to delete it? Just write to me and I will sort it out:",
-        "Personuppgiftsansvarig: Aygen Ömur Mehmethan · Tillsynsmyndighet enligt GDPR: Integritetsskyddsmyndigheten (IMY) · Senast uppdaterad 4 december 2026": "Data controller: Aygen Ömur Mehmethan · Supervisory authority under GDPR: the Swedish Authority for Privacy Protection (IMY) · Last updated 4 December 2026",
         "Pågår nu": "In progress",
         "Startar i morgon": "Starts tomorrow",
         "Väljer du mörkt läge sparas bara det valet i din webbläsare, så att sidan visas likadant nästa gång. Det skickas inte någonstans.": "If you choose dark mode, only that choice is saved in your browser so the site looks the same next time. It is not sent anywhere.",

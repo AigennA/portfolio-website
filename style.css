@@ -3594,10 +3594,6 @@ button#menu-icon:focus-visible {
     word-break: break-word;
     overflow-wrap: anywhere;
 }
-.privacy-meta {
-    font-size: 0.85rem !important;
-    color: var(--muted) !important;
-}
 .footer-link {
     margin-left: 0.8rem;
     color: #FFF8F3;
